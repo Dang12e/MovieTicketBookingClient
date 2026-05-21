@@ -22,3 +22,19 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Maven - Loại bỏ thư mục build
+target/
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+
+# IDE - Eclipse
+.settings/
+.project
+.classpath
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
