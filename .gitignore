@@ -1,0 +1,15 @@
+# Maven - Loại bỏ thư mục build
+target/
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+
+# IDE - Eclipse
+.settings/
+.project
+.classpath
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
